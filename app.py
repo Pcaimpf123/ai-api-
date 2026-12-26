@@ -21,7 +21,7 @@ import requests
 from flask import Flask, request, jsonify, send_from_directory, Response
 
 # ============================ 用户配置区 ============================
-API_KEY = "sk-OTjutp33CCrBUPE2SAQvL1QIhIlEVAfmzxW99aQi3GFZDRGd"                                   # <-- 在这里填写你的 API Key
+API_KEY = ""                                   # <-- 在这里填写你的 API Key
 VIDEO_API_URL = "https://api.apimart.ai/v1/videos/generations"  # <-- sora-2 视频生成接口
 IMAGE_API_URL = "https://api.apimart.ai/v1/images/generations"  # <-- gpt-image-2 图片生成接口
 VIDEO_MODEL = "sora-2"
